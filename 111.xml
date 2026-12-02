@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<racerslist>
+    <racer country="Нидерланды" name="Макс Ферстаппен" number="1" recordTime="1:05.619" team="Red Bull Racing" track="Ред Булл Ринг" wins="62"/>
+    <racer country="Великобритания" name="Льюис Хэмилтон" number="44" recordTime="1:24.303" team="Ferrari" track="Сильверстоун" wins="105"/>
+    <racer country="Монако" name="Шарль Леклер" number="16" recordTime="1:10.270" team="Ferrari" track="Монако" wins="8"/>
+    <racer country="Великобритания" name="Ландо Норрис" number="4" recordTime="1:34.482" team="McLaren" track="Сингапур" wins="3"/>
+</racerslist>
